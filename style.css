@@ -1,0 +1,17 @@
+ /* Logo (top-left X) */
+.sidebar img {
+  width: 10px;   /* smaller logo size */
+  height: 10px;
+  margin: 0 15px;
+  display: flex;
+  cursor: pointer;
+}
+
+
+/* Feed Post Images */
+.tweet profile{
+  width: 40px;      
+  border-radius: 40px;
+  margin-top: 10px;
+
+}

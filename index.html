@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Twitter Clone</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+    body { display: flex; justify-content: center; background: #f5f8fa; }
+
+    .container {
+      display: flex;
+      width: 100%;
+      max-width: 1200px; /* keeps it centered like real Twitter */
+    }
+
+    /* Sidebar */
+    .sidebar img {
+     width: 70px;   /* smaller logo size */
+  height: 60px;
+  margin: 15px;
+  padding: 10px;
+  display: flex;
+  cursor: pointer;
+    
+}
+    
+    .sidebar h2 { color: #1d9bf0; margin-bottom: 20px; }
+    .sidebar a { display: block; padding: 12px 0; font-size: 18px; color: #1d9bf0; text-decoration: none; }
+    
+
+
+    /* Feed */
+    .feed {
+      flex: 0.6; /* 60% */
+      border-right: 1px solid #ddd;
+      background: white;
+      min-width: 400px;
+    }
+    .tweet-box {
+      padding: 15px;
+      border-bottom: 1px solid #ddd;
+    }
+    .tweet-box textarea {
+      width: 100%;
+      height: 60px;
+      border: none;
+      outline: none;
+      font-size: 16px;
+      resize: none;
+    }
+    .tweet-box button {
+      background: #1d9bf0;
+      color: white;
+      padding: 8px 16px;
+      border: none;
+      border-radius: 20px;
+      float: right;
+      cursor: pointer;
+    }
+    .tweet {
+      padding: 15px;
+      border-bottom: 1px solid #ddd;
+    }
+    .tweet h3 { font-size: 16px; color: #333; }
+    .tweet p { margin-top: 5px; font-size: 14px; }
+    .tweet img { max-width: 100%; border-radius: 10px; margin-top: 10px; }
+
+    /* Rightbar */
+    .rightbar {
+      flex: 0.25; /* 25% */
+      padding: 20px;
+      background: white;
+      min-width: 250px;
+    }
+    .search {
+      padding: 10px;
+      border-radius: 20px;
+      border: 1px solid #ddd;
+      width: 100%;
+      margin-bottom: 20px;
+    }
+    
+    /* Responsive */
+    @media (max-width: 1000px) {
+      .rightbar { display: none; }
+      .feed { flex: 1; }
+    }
+    @media (max-width: 700px) {
+      /*.sidebar { display: none; }
+      .feed { flex: 1; }*/
+    .sidebar img {
+        width: 1.2em;
+        height: 1.2em;
+        margin: 0 0.5em;
+    }
+    .sidebar {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+    }
+}
+    
+    .tweet-box p{
+        font-size: 35px;
+        align-items: center;
+        text-align: center;
+        
+    }
+    .profile img{
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+    .profile span{
+        font-size: 30px;
+        font-style: bold;
+        align-items: center;
+    }
+    .profile span img{
+        width: 18px;
+        height: 18px;
+        vertical-align: middle;
+      margin-left: 15px;
+    
+    }
+    .hlo p{
+        font-size: 25px;
+        font-style: bolder;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+    .hlo img{
+        height: 255px;
+        width: 230px;
+
+    }
+    .main-tabs {
+  display: flex;
+  border-bottom: 1.5px solid#eee;
+  margin:20px;
+  padding:2px ;
+  gap: 300px; /* separate the tabs */
+  border-radius: 5px;
+  border: 2px solid rgb(245, 239, 239);
+  font-size: 20px;
+  
+}
+.tab {
+  background: none;
+  border: none;
+  font-size: 1.2em;
+  padding: 0 0 8px 0;
+  color: #222;
+  font-weight: 500;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.2s;
+}
+.tab.active {
+  font-weight: bold;
+  color: #020608;
+  border-bottom: 2.5px solid #1d9bf0;
+}
+.beauty span img{
+   width: 18px;
+        height: 18px;
+        vertical-align: middle;
+      margin-left: 15px;
+    
+
+}
+.beauty span{
+ font-size: 30px;
+        font-style: bold;
+        align-items: center;
+     }
+       .beauty img{
+        width: 38px;
+        height: 48px;
+        border-radius: 50%;
+        object-fit: cover;
+       }
+      .Niti{
+
+      } 
+      
+      .premium-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 1px 6px #67d0ea;
+  padding: 1.5rem;
+  margin-top: 1rem;
+  max-width: 330px;
+  border: 2px solid rgb(241, 237, 237);
+}
+ 
+
+       
+  </style>
+</head>
+<body>
+  
+  <div class="container">
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <img src="img.png" alt="Twitter">
+      <img src="home-black-silhouette-svgrepo-com.svg" alt="Home">
+      <img src="search-svgrepo-com.svg" alt="Search">
+      <img src="notification-icon.svg"alt="Notification">
+      <img src="text-message-icon (1).svg" alt="Message">
+      <img src="grok-icon.svg" alt="Grok">
+      <img src="user-profile.svg" alt="profile">
+      <img src="More circle.svg" alt="more">
+      <img src="img5.png" alt="Post">
+      <img src="img6.png" alt="Acount">
+    </div>
+
+    <!-- Feed -->
+    
+    <div class="feed">
+      <div class="main-tabs">
+      <button class="tab active">For You</button>
+      <button class="tab">Following</button>
+     </div>
+      <div class="tweet-box">
+        <img src="img6.png">
+        <p>What's happening?</p>
+        <img src="img8.png">
+        <button>Tweet</button>
+        <div style="clear:both;"></div>
+      </div>
+      <div class="tweet">
+        <div class="profile">
+        <img src="img 4.png"/>
+        <span>SoniBhardwaj  
+        <img src="img9.png"></span>
+
+        </div>
+        <div class="hlo">
+        <p>Beautiful Seen</p>
+        <img src="img 2.png" alt="post">
+        </div>
+        <div class="beauty">
+          <img src="img 4.png"/>
+          <span>SoniBhardwaj
+          <img src="img9.png">
+          </span>
+        </div>
+        <div class="Niti">
+          <p>"Tiny creatures, big impact. Insects: nature's unsung champions," "Embrace the buzz, discover the wonder," "Small marvels, massive diversity. Insects: the architects of our world," "Life is better with bugs: explore nature from the ground up," and "Insects: nature's little designers, building a greener future". </p>
+          <img src="img17.png"/>
+        </div>
+        <div class="beauty">
+          <img src="img 4.png"/>
+          <span>SoniBhardwaj
+          <img src="img9.png">
+          </span>
+        </div>
+        <div class="hlo niti">
+          <p>their wisdom, strength, and role as symbols of life, nature's poetry, and the connection to our roots.</p>
+          <img src="img16.png"/>
+        </div>
+        <div class="beauty">
+          <img src="img 4.png"/>
+          <span>SoniBhardwaj
+          <img src="img9.png">
+          </span>
+        </div>
+        <div class="natural">
+          <p>"Water is Life, Save it for Life," "Don't Let Water Run Away, Save It Today," "No Water, No Life," "Every Drop Counts," and "Save Water, Save Our Future". </p>
+          <img src="img15.png"/>
+        </div>
+        </div>
+      </div>
+       <!-- Right Sidebar -->
+    <div class="rightbar">
+      <input type="text" placeholder="Search Twitter" class="search">
+      <div className="premium-card">
+        <h2 className="font-bold text-xl mb-2">Subscribe to Premium</h2>
+        <p className="mb-4">
+          Subscribe to unlock new features <br />
+          and if eligible, receive a share of revenue.
+        </p>
+        <button className="bg-blue-500 text-white px-4 py-2 rounded font-semibold">Subscribe</button>
+      </div>
+      
+      
+      const trends = [
+      { category: "Sports · Trending",
+      topic: "Rajat Patidar", posts: "2,358 posts" },
+      { category: "Business & finance ·Trending", 
+      topic: "#TITRfiling", posts: "2,094 posts" },
+      { category: "Politics.Trending", 
+      topic: "#Extend_due_date_now", posts: "1,116 posts" },
+  { category: "Technology · Trending", 
+  topic: "#SmoothandPowerful", posts: "12.8K posts" },
+  ];
+  
+  function TrendsSidebar() {
+    return (
+      <div className="w-[350px] p-4 bg-white rounded-xl shadow">
+        <h2 className="font-bold text-xl mb-4">What's happening</h2>
+        <div>
+          <div className="flex mb-4 items-center">
+            <img src="img 3.png" alt="The Akise Show" className="w-10 h-10 rounded mr-3"/>
+            <div>
+              <div className="text-xs font-medium text-gray-500">LIVE</div>
+              <div className="font-semibold">The Akise Show</div>
+            </div>
+        </div>
+        {trends.map((trend, idx) => (
+          <div key={idx} className="mb-3">
+            <div className="text-xs text-gray-500">{trend.category}</div>
+            <div className="font-semibold">{trend.topic}</div>
+            <div className="text-xs text-gray-400">{trend.posts}</div>
+          </div>
+          ))}
+          <button className="text-blue-500 font-semibold mt-2">Show more</button>
+        </div>
+      </div>
+      );
+    }
+  </div>
+</div>
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>
