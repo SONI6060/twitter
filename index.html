@@ -26,7 +26,7 @@
 }
     
     .sidebar h2 { color: #1d9bf0; margin-bottom: 20px; }
-    .sidebar a { display: block; padding: 12px 0; font-size: 18px; color: #1d9bf0; text-decoration: none; }
+    .sidebar a { display: block; padding:-2px ; font-size: 18px; color: #1d9bf0; text-decoration: none; }
     
 
 
@@ -63,7 +63,7 @@
       border-bottom: 1px solid #ddd;
     }
     .tweet h3 { font-size: 16px; color: #333; }
-    .tweet p { margin-top: 5px; font-size: 14px; }
+    .tweet p { margin-top: 5px; font-size: 14px;  }
     .tweet img { max-width: 100%; border-radius: 10px; margin-top: 10px; }
 
     /* Rightbar */
@@ -75,8 +75,8 @@
     }
     .search {
       padding: 10px;
-      border-radius: 20px;
-      border: 1px solid #ddd;
+      border-radius: 30px;
+      border: 1px solid #cfcfcf;
       width: 100%;
       margin-bottom: 20px;
     }
@@ -105,6 +105,7 @@
         font-size: 35px;
         align-items: center;
         text-align: center;
+        color: rgb(185, 184, 184);
         
     }
     .profile img{
@@ -150,8 +151,8 @@
   background: none;
   border: none;
   font-size: 1.2em;
-  padding: 0 0 8px 0;
-  color: #222;
+  padding:  0 8px ;
+  color: #686565;
   font-weight: 500;
   cursor: pointer;
   border-bottom: 2px solid transparent;
@@ -161,6 +162,9 @@
   font-weight: bold;
   color: #020608;
   border-bottom: 2.5px solid #1d9bf0;
+  margin: 25px;
+  padding: 0;
+  align-items: center;
 }
 .beauty span img{
    width: 18px;
@@ -181,22 +185,191 @@
         border-radius: 50%;
         object-fit: cover;
        }
-      .Niti{
-
-      } 
       
-      .premium-card {
+      
+       .rightbar {
   background: white;
   border-radius: 12px;
-  box-shadow: 0 1px 6px #67d0ea;
+  
+  box-shadow: 0 1px 6px #afb3b4;
   padding: 1.5rem;
   margin-top: 1rem;
-  max-width: 330px;
+  width: 350px;;
   border: 2px solid rgb(241, 237, 237);
+  
+} 
+.rightbar .subscribe{
+  background-color: #1d9bf0 ;
+  color: white;
+  padding: 10px 40px;
+  margin: 30px;
+  border-radius: 40px;
+  border: 2px solid #1d9bf0;
+  font-size: 1.5rem;
 }
- 
+ .account{
+  margin-top: 59px;
+ }
+ .soni{
+  margin: -7px;
+  padding: 9px;
+  background-color: whitesmoke;
+  border: 2px solid #989b9c;
+  border-radius: 30px;
+ }
+ .whats-happening {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  padding: 18px;
+  max-width: 350px;
+  margin-top: 24px;
+  border:2px solid rgb(167, 160, 160);
+  font-size: 20px;
+  width: 283px;
+  
+}
+.whats-happening h2 {
+  font-size: 1.5em;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+.trend-card, .trend-item {
+  margin-bottom: 18px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+}
+.trend-card img.trend-image {
+  width: 50px;
+  height: 50px;
+  border-radius: 8px;
+  margin-right: 10px;
+}
+.trend-card strong, .trend-item strong {
+  display: block;
+  margin-bottom: 2px;
+  font-weight: bold;
+}
+.trend-item span,
+.trend-card span {
+  font-size: 0.92em;
+  color: #556;
+  margin-bottom: 1px;
+}
+   .show-more {
+  display: block;
+  color: #1da1f2;
+  font-size: 1em;
+  font-weight: 500;
+  margin: 8px 0;
+  text-decoration: none;
+  cursor: pointer;
+}
+.show-more:hover {
+  text-decoration: underline;
+}  
 
-       
+.who-to-follow {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  padding: 18px;
+  margin-top: 20px;
+  max-width: 340px;
+  border: 2px solid rgb(175, 170, 170)
+}
+.who-to-follow h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 13px;
+}
+.user-suggestion {
+  display: flex;
+  align-items: center;
+  margin-bottom: 14px;
+  gap: 14px;
+}
+.user-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+}
+.user-details {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+.user-name {
+  font-weight: bold;
+}
+.user-handle {
+  font-size: 0.97em;
+  color: #667;
+}
+.verify-badge {
+  color: #1da1f2;
+  font-size: 1.1em;
+  margin-left: 4px;
+}
+.rightbar follow-btn {
+  background: #63a4e6;
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 1em;
+  margin-left: 9px;
+  min-width: 80px;
+  max-width: 100px;
+  text-align:center;
+  box-shadow: none;
+  white-space: nwrap;
+  transition: backgroung 0.2s;
+}
+.follow-btn:hover{
+  background: #444;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0px 5px;
+}
+.show-more {
+  display: block;
+  color: #1da1f2;
+  text-decoration: none;
+  font-weight: 500;
+  margin-top: 8px;
+}
+.show-more:hover {
+  text-decoration: underline;
+}
+.footer-bar {
+  font-size: 0.96em;
+  color: #444;
+  padding: 16px 0 6px 0;
+  text-align: left;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+}
+.footer-bar a {
+  text-decoration: none;
+  color: #444;
+  margin-right: 3px;
+}
+.footer-bar a:hover {
+  text-decoration: underline;
+  color: #1da1f2;
+}
+.copyright {
+  margin-left: 8px;
+  color: #888;
+}
   </style>
 </head>
 <body>
@@ -204,25 +377,58 @@
   <div class="container">
     <!-- Sidebar -->
     <div class="sidebar">
-      <img src="img.png" alt="Twitter">
-      <img src="home-black-silhouette-svgrepo-com.svg" alt="Home">
-      <img src="search-svgrepo-com.svg" alt="Search">
-      <img src="notification-icon.svg"alt="Notification">
-      <img src="text-message-icon (1).svg" alt="Message">
-      <img src="grok-icon.svg" alt="Grok">
-      <img src="user-profile.svg" alt="profile">
-      <img src="More circle.svg" alt="more">
-      <img src="img5.png" alt="Post">
-      <img src="img6.png" alt="Acount">
+          <a href="/Twitter"
+            title="Twitter"
+            class="sidebar-icon">           
+          <img src="img.png" alt="Twitter"></a>
+          <a href="/home"
+           title="Home"
+           class="sidebar-icon">
+           <img src="home-black-silhouette-svgrepo-com.svg" alt="Home"></a>
+            <a href="/explore"
+            title="Explore"
+           class="sidebar-icon">
+           <img src="search-svgrepo-com.svg" alt="Search"></a>
+           <a href="/Notifications"
+           title="Notifications"
+           class="sidebar-icon">
+      <img src="notification-icon.svg"alt="Notification"></a>
+      <a href="/message"
+      title="Message"
+      class="sidebar-icon">
+      <img src="text-message-icon (1).svg" alt="Message"></a>
+      <a href="/grok"
+      title="Grok"
+      class="sidebar-icon">
+      <img src="grok-icon.svg" alt="Grok"></a>
+      <a href="/profile"
+      title="Profile"
+      class="sidebar-icon">
+      <img src="user-profile.svg" alt="profile"></a>
+      <a href="/more"
+      title="More"
+      class="sidebar-icon">
+      <img src="More circle.svg" alt="more"></a>
+      <a href="/post"
+      title="Post"
+      class="sidebar-icon">
+      <img src="img5.png" alt="Post"></a>
+      <div class="account">
+      <a href="/account"
+      title="Account"
+      class="sidebar-icon">
+      <img src="img6.png" alt="Acount"></a>
+      </div>
     </div>
 
     <!-- Feed -->
     
     <div class="feed">
       <div class="main-tabs">
-      <button class="tab active">For You</button>
-      <button class="tab">Following</button>
+          <button id="forYouTab" class="tab active">For You</button>
+         <button id="FollowingTab" class="tab">Following</button>
      </div>
+     <div id="feedContent"></div>
       <div class="tweet-box">
         <img src="img6.png">
         <p>What's happening?</p>
@@ -271,10 +477,14 @@
           <p>"Water is Life, Save it for Life," "Don't Let Water Run Away, Save It Today," "No Water, No Life," "Every Drop Counts," and "Save Water, Save Our Future". </p>
           <img src="img15.png"/>
         </div>
+        <div id="followingFeed"
+        class="feed-section"
+        style="display:none;"></div>
         </div>
       </div>
        <!-- Right Sidebar -->
     <div class="rightbar">
+      <div class="soni">
       <input type="text" placeholder="Search Twitter" class="search">
       <div className="premium-card">
         <h2 className="font-bold text-xl mb-2">Subscribe to Premium</h2>
@@ -282,47 +492,77 @@
           Subscribe to unlock new features <br />
           and if eligible, receive a share of revenue.
         </p>
-        <button className="bg-blue-500 text-white px-4 py-2 rounded font-semibold">Subscribe</button>
-      </div>
-      
-      
-      const trends = [
-      { category: "Sports · Trending",
-      topic: "Rajat Patidar", posts: "2,358 posts" },
-      { category: "Business & finance ·Trending", 
-      topic: "#TITRfiling", posts: "2,094 posts" },
-      { category: "Politics.Trending", 
-      topic: "#Extend_due_date_now", posts: "1,116 posts" },
-  { category: "Technology · Trending", 
-  topic: "#SmoothandPowerful", posts: "12.8K posts" },
-  ];
-  
-  function TrendsSidebar() {
-    return (
-      <div className="w-[350px] p-4 bg-white rounded-xl shadow">
-        <h2 className="font-bold text-xl mb-4">What's happening</h2>
-        <div>
-          <div className="flex mb-4 items-center">
-            <img src="img 3.png" alt="The Akise Show" className="w-10 h-10 rounded mr-3"/>
-            <div>
-              <div className="text-xs font-medium text-gray-500">LIVE</div>
-              <div className="font-semibold">The Akise Show</div>
-            </div>
-        </div>
-        {trends.map((trend, idx) => (
-          <div key={idx} className="mb-3">
-            <div className="text-xs text-gray-500">{trend.category}</div>
-            <div className="font-semibold">{trend.topic}</div>
-            <div className="text-xs text-gray-400">{trend.posts}</div>
-          </div>
-          ))}
-          <button className="text-blue-500 font-semibold mt-2">Show more</button>
+        <button class="subscribe">Subscribe</button>
         </div>
       </div>
-      );
-    }
+      <div class="whats-happening">
+  <h2>What's happening</h2>
+  <div class="trend-card">
+    <img src="v1111.png" alt="Event" class="trend-image">
+    <div>
+      <strong>Milan Fashion Week 2025 Womenswear SS26</strong>
+      <span>LIVE</span>
+    </div>
   </div>
+  <div class="trend-item">
+    <strong>Thamma Trailer Out</strong>
+    <div>In Cinemas This Diwali On 21st October<br><small>Promoted by Maddockfilms</small></div>
+  </div>
+  <div class="trend-item">
+    <span>Business & finance · Trending</span>
+    <strong>#Swadeshi4G</strong>
+    <span>2,349 posts                ...</span>
+  </div>
+  <div class="trend-item">
+    <span>Entertainment · Trending         ...</span>
+    <strong>#TovinoTho</strong>
+  </div>
+  <a href="/show more"id="shoeMoreTrends" class=""show-more>Show More</a>
 </div>
+      <div class="who-to-follow">
+  <h2>Who to follow</h2>
+  <div class="user-suggestion">
+    <img src="president.png" alt="User 1" class="user-avatar">
+    <div class="user-details">
+      <span class="user-name">President o...</span>
+      <span class="user-handle">@rashtrapatibh...</span>
+      <span class="verify-badge">&#10004;</span>
+    </div>
+    <button class="follow-btn">Follow</button>
+  </div>
+  <div class="user-suggestion">
+    <img src="skpgl.png" alt="User 2" class="user-avatar">
+    <div class="user-details">
+      <span class="user-name">Surya Kum...</span>
+      <span class="user-handle">@surya_14kumar</span>
+      <span class="verify-badge">&#10004;</span>
+    </div>
+    <button class="follow-btn">Follow</button>
+  </div>
+  <div class="user-suggestion">
+    <img src="rsc.png" alt="User 3" class="user-avatar">
+    <div class="user-details">
+      <span class="user-name">Rohit Shar...</span>
+      <span class="user-handle">@ImRo45</span>
+      <span class="verify-badge">&#10004;</span>
+    </div>
+    <button class="follow-btn">Follow</button>
+  </div>
+  <a href="#" class="show-more">Show more</a>
+</div>
+      
+      <div class="footer-bar">
+  <a href="#">Terms of Service</a> |
+  <a href="#">Privacy Policy</a> |
+  <a href="#">Cookie Policy</a> |
+  <a href="#">Accessibility</a> |
+  <a href="#">Ads info</a> |
+  <a href="#">More ...</a>
+  <span class="copyright">© 2025 X Corp.</span>
+</div>
+      
+  
+  
 </div>
 <script src="script.js"></script>
 
